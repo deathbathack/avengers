@@ -6,5 +6,6 @@ Es importante agregar donde pelean o viven los heroes y villanos.
 * Metropolis
 * gotham 2
 * gotham 3
+* gotham 4
 
 *Se ha arreglado el bug*
