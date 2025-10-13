@@ -11,4 +11,6 @@ Es importante agregar donde pelean o viven los heroes y villanos.
 * gotham 6
 * gotham 7
 * gotham 8
+
+
 *Se ha arreglado el bug*
